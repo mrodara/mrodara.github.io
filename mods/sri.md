@@ -61,6 +61,7 @@ layout: default
 * [SRI-DOCKER-UT03 - Pila LAMP paso a paso con VHosts, SSL, controles de acceso y autenticación](https://drive.google.com/file/d/1K7TEQiVi9wB5jzxMM1HdhYcZ91mZJGme/view?usp=sharing)
 * [SRI-DOCKER-UT03 - Pila LAMP paso a paso con VHosts, SSL, controles de acceso y autenticación + DNS Bind9](https://drive.google.com/file/d/1Vq8Cyhxd7BmXntX_2jbFV28lq5wu_eqq/view?usp=sharing)
 * [ENUNCIADO TAREAL PRESENCIAL PARCIAL ELIMINATORIA 09/12/2026](../presentaciones/SRI/SRI_Tarea_Presencial_Parcial1_09122026.pdf)
+* [PAQUETE INICIAL PROYECTO TAREAL PRESENCIAL PARCIAL ELIMINATORIA 09/12/2026](../presentaciones/SRI/SRI_Parcial_1T_2026_27_Inicio.zip)
 
 #### UT04 Servicios de transferencia de archivos
 
