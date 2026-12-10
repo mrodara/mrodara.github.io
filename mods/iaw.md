@@ -22,8 +22,11 @@ layout: default
 * [UT03-Administración de gestores de contenidos](../presentaciones/IAW/IAW-UT03-slides.pdf)(PDF)  
 * [UT03-Administración de gestores de contenidos](../presentaciones/IAW/IAW-UT03-slides.pptx)(Powerpoint)
 
-    
-* [UT04-Implantación de aplicaciones de ofimática web](https://slides.com/manueljesusrodriguezarabi/iaw-ut02-instalacion-de-servidores-de-gestores-de-contenidos/fullscreen)  
+#### UT04-Implantación de aplicaciones de ofimática web
+* [UT04-Implantación de aplicaciones de ofimática web](../presentaciones/IAW/IAW-UT04-slides.pdf)(PDF)  
+* [UT04-Implantación de aplicaciones de ofimática web](../presentaciones/IAW/IAW-UT04-slides.pptx)(Powerpoint)   
+* [UT04-Implantación de aplicaciones de ofimática web](https://slides.com/manueljesusrodriguezarabi/iaw-ut02-instalacion-de-servidores-de-gestores-de-contenidos/fullscreen)
+  
 * [UT05-Programación de documentos web utilizando lenguajes de script de servidor](https://slides.com/manueljesusrodriguezarabi/iaw-ut04-implantacion-de-aplicaciones-de-ofimatica-web/fullscreen)  
 * [UT06-Acceso a bases de datos desde lenguajes de script de servidor](https://slides.com/manueljesusrodriguezarabi/code/fullscreen)  
 * [UT07-Adaptación de Gestores de Contenidos](https://view.genial.ly/625312d216c2b50018597ec8/presentation-iaw-07-adaptaciongestorescontenidos)  
